@@ -35,4 +35,4 @@ Open `index.html` in Chrome or Edge. Keep the `vendor` and `assets` folders besi
 
 ## Showroom notes
 
-This is a promotional site for the Aruvi saree showroom. Reels animate still photographs. Hanger views illustrate how the sarees might look folded. The loom demonstrates colour combinations. Book Call opens the device’s phone app with the showroom number ready to dial.
+This is a promotional site for the Aruvi saree showroom. Reels animate still photographs. Hanger views illustrate how the sarees might look folded. The loom demonstrates colour combinations. Book a Call opens the device’s phone app with the showroom number ready to dial.

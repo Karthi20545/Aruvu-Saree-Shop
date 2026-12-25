@@ -478,11 +478,9 @@ h3{font-size:clamp(23px,2.45vw,56px);line-height:1.05;font-weight:750;letter-spa
 .book-call:hover,.book-call:focus-visible{background:var(--ivory)}
 .book-call i{display:flex}
 .book-call i svg{width:1.25em;stroke-width:1.9}
-.book-call b{font-weight:600;letter-spacing:.035em;border-left:1px solid #54132155;margin-left:.5em;padding-left:.8em}
 .footer-links .pill{width:fit-content}
 @media(max-width:1199px){
  .book-call{font-size:13px;padding:5px 15px;line-height:1.2}
- .book-call b{display:block;border:0;margin:1px 0 0;padding:0;font-size:11px}
 }
 @media(max-width:900px){.book-call{margin-right:6px}}
 .utilities button{display:grid;place-items:center;width:38px;height:42px;position:relative}
