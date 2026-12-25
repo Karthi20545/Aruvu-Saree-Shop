@@ -486,9 +486,21 @@ h3{font-size:clamp(23px,2.45vw,56px);line-height:1.05;font-weight:750;letter-spa
 #explore[open] summary i{transform:rotate(-90deg)}
 #explore>div{position:absolute;top:calc(100% + 10px);left:-1.2em;padding:.8em 1.4em;width:12em;background:#400b12;border:1px solid #f0ce9444;box-shadow:0 9px 28px #21000538;border-radius:7px}
 .utilities{justify-self:end;gap:8px}
-.utilities .showroom-link{display:inline-flex;gap:.4em;align-items:center;white-space:nowrap;width:auto;color:var(--gold)}
-.showroom-link svg{width:1em;height:1em}
-@media(max-width:900px){.utilities .showroom-link{margin-right:10px;font-size:13px}}
+.book-call{
+ display:inline-flex;align-items:center;justify-content:center;gap:.65em;white-space:nowrap;
+ min-height:44px;padding:.6em 1.2em;background:var(--gold);border-radius:2em;color:#3b090e;
+ font-weight:700;transition:background .2s;
+}
+.book-call:hover,.book-call:focus-visible{background:var(--ivory)}
+.book-call i{display:flex}
+.book-call i svg{width:1.25em;stroke-width:1.9}
+.book-call b{font-weight:600;letter-spacing:.035em;border-left:1px solid #54132155;margin-left:.5em;padding-left:.8em}
+.footer-links .pill{width:fit-content}
+@media(max-width:1199px){
+ .book-call{font-size:13px;padding:5px 15px;line-height:1.2}
+ .book-call b{display:block;border:0;margin:1px 0 0;padding:0;font-size:11px}
+}
+@media(max-width:900px){.book-call{margin-right:6px}}
 .utilities button{display:grid;place-items:center;width:38px;height:42px;position:relative}
 .utilities svg{width:clamp(20px,1.65vw,29px);height:auto;stroke-width:1.45}
 #menu{display:none}
@@ -650,7 +662,9 @@ h3{font-size:clamp(23px,2.45vw,56px);line-height:1.05;font-weight:750;letter-spa
       </details>
     </nav>
     <div class="utilities">
-      <button class="showroom-link" data-info="Visit Aruvi">Visit Aruvi <i data-icon="up"></i></button>
+      <a class="book-call" href="tel:+919345205513" aria-label="Book Call with Aruvi at 9345205513">
+        <i data-icon="phone"></i><span>Book Call <b>9345205513</b></span>
+      </a>
       <button id="menu" data-icon="menu" aria-label="Menu" aria-expanded="false" aria-controls="navigation"></button>
     </div>
   </header>
@@ -724,7 +738,7 @@ h3{font-size:clamp(23px,2.45vw,56px);line-height:1.05;font-weight:750;letter-spa
     <footer class="stage" id="footer">
       <canvas id="sign" aria-hidden="true"></canvas>
       <div class="footer-links">
-        <div><h3>Woven in Kanchipuram.<br>Worn in celebration.</h3><button class="pill mt-3" data-info="Visit Aruvi">Visit Aruvi ↗</button></div>
+        <div><h3>Woven in Kanchipuram.<br>Worn in celebration.</h3><a class="pill mt-3" href="tel:+919345205513">Book Call · 9345205513</a></div>
         <div><strong>Collections</strong><a href="#shop">Silk sarees</a><a href="#moods">Four moods</a><a href="#bridal">Bridal silks</a></div>
         <div><strong>Inspiration</strong><a href="#muse">The Muse</a><a href="#looks">Lookbook</a><a href="#reels">Muse reels</a></div>
         <div><strong>Craft</strong><a href="#loom">The loom</a><button data-info="Zari borders">Zari borders</button><button data-info="The pallu">The pallu</button></div>
@@ -751,6 +765,7 @@ const wrap = (n,len)=>((n%len)+len)%len;
 const narrow = matchMedia('(max-width: 760px)');
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const icons={
+  phone:'M8.4 3.4 10 7.2a1.6 1.6 0 0 1-.4 1.9L8 10.5a15 15 0 0 0 5.5 5.5l1.4-1.6a1.6 1.6 0 0 1 1.9-.4l3.8 1.6a1.6 1.6 0 0 1 1 1.7l-.4 2.5a2 2 0 0 1-2.1 1.7A18.1 18.1 0 0 1 2.5 4.9a2 2 0 0 1 1.7-2.1l2.5-.4a1.6 1.6 0 0 1 1.7 1Z',
   arrow:'M4 12h16m-6-6 6 6-6 6', up:'M5 19 19 5M6 5h13v13',
   plus:'M5 12h14M12 5v14', menu:'M3 6h18M3 12h18M3 18h18',
   left:'m15 5-7 7 7 7',right:'m9 5 7 7-7 7', close:'M5 5l14 14m0-14L5 19',play:'M6 4v16l13-8Z'
@@ -1181,7 +1196,6 @@ function story(index){
 }
 $('#dialog').addEventListener('hide.bs.modal',()=>{if($('.duration'))$('.duration').onanimationend=null});
 const info={
- 'Visit Aruvi':'Join us at our Kanchipuram showroom. Bring a blouse, a family jewel or a colour you love. See how the silk catches the light and try different borders over your shoulder.',
  'About Aruvi':'At Aruvi in Kanchipuram, we bring wedding silks, festive colours and soft everyday drapes together under one roof. Our favourite part is watching a family unfold a saree and imagine the day it will be worn.',
  'Zari borders':'Look closely at the edges of an Aruvi silk. A narrow line of zari adds a glint to each pleat, while a broad floral border frames the entire drape.',
  'The pallu':'The pallu is the end of a saree that falls over the shoulder. Spread it out to see the motifs in full, or pleat it to bring the border into focus.'

@@ -5,6 +5,7 @@ const wrap = (n,len)=>((n%len)+len)%len;
 const narrow = matchMedia('(max-width: 760px)');
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const icons={
+  phone:'M8.4 3.4 10 7.2a1.6 1.6 0 0 1-.4 1.9L8 10.5a15 15 0 0 0 5.5 5.5l1.4-1.6a1.6 1.6 0 0 1 1.9-.4l3.8 1.6a1.6 1.6 0 0 1 1 1.7l-.4 2.5a2 2 0 0 1-2.1 1.7A18.1 18.1 0 0 1 2.5 4.9a2 2 0 0 1 1.7-2.1l2.5-.4a1.6 1.6 0 0 1 1.7 1Z',
   arrow:'M4 12h16m-6-6 6 6-6 6', up:'M5 19 19 5M6 5h13v13',
   plus:'M5 12h14M12 5v14', menu:'M3 6h18M3 12h18M3 18h18',
   left:'m15 5-7 7 7 7',right:'m9 5 7 7-7 7', close:'M5 5l14 14m0-14L5 19',play:'M6 4v16l13-8Z'
@@ -435,7 +436,6 @@ function story(index){
 }
 $('#dialog').addEventListener('hide.bs.modal',()=>{if($('.duration'))$('.duration').onanimationend=null});
 const info={
- 'Visit Aruvi':'Join us at our Kanchipuram showroom. Bring a blouse, a family jewel or a colour you love. See how the silk catches the light and try different borders over your shoulder.',
  'About Aruvi':'At Aruvi in Kanchipuram, we bring wedding silks, festive colours and soft everyday drapes together under one roof. Our favourite part is watching a family unfold a saree and imagine the day it will be worn.',
  'Zari borders':'Look closely at the edges of an Aruvi silk. A narrow line of zari adds a glint to each pleat, while a broad floral border frames the entire drape.',
  'The pallu':'The pallu is the end of a saree that falls over the shoulder. Spread it out to see the motifs in full, or pleat it to bring the border into focus.'

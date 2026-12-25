@@ -470,9 +470,21 @@ h3{font-size:clamp(23px,2.45vw,56px);line-height:1.05;font-weight:750;letter-spa
 #explore[open] summary i{transform:rotate(-90deg)}
 #explore>div{position:absolute;top:calc(100% + 10px);left:-1.2em;padding:.8em 1.4em;width:12em;background:#400b12;border:1px solid #f0ce9444;box-shadow:0 9px 28px #21000538;border-radius:7px}
 .utilities{justify-self:end;gap:8px}
-.utilities .showroom-link{display:inline-flex;gap:.4em;align-items:center;white-space:nowrap;width:auto;color:var(--gold)}
-.showroom-link svg{width:1em;height:1em}
-@media(max-width:900px){.utilities .showroom-link{margin-right:10px;font-size:13px}}
+.book-call{
+ display:inline-flex;align-items:center;justify-content:center;gap:.65em;white-space:nowrap;
+ min-height:44px;padding:.6em 1.2em;background:var(--gold);border-radius:2em;color:#3b090e;
+ font-weight:700;transition:background .2s;
+}
+.book-call:hover,.book-call:focus-visible{background:var(--ivory)}
+.book-call i{display:flex}
+.book-call i svg{width:1.25em;stroke-width:1.9}
+.book-call b{font-weight:600;letter-spacing:.035em;border-left:1px solid #54132155;margin-left:.5em;padding-left:.8em}
+.footer-links .pill{width:fit-content}
+@media(max-width:1199px){
+ .book-call{font-size:13px;padding:5px 15px;line-height:1.2}
+ .book-call b{display:block;border:0;margin:1px 0 0;padding:0;font-size:11px}
+}
+@media(max-width:900px){.book-call{margin-right:6px}}
 .utilities button{display:grid;place-items:center;width:38px;height:42px;position:relative}
 .utilities svg{width:clamp(20px,1.65vw,29px);height:auto;stroke-width:1.45}
 #menu{display:none}
