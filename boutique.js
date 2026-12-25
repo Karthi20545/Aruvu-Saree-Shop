@@ -8,7 +8,7 @@ const boutique=(()=>{
     ['Find your','colour.','An aisle lined with shelves of jewel-toned silk sarees'],
     ['Feel the','silk.','A woman in a powder blue and silver saree between shelves of folded silks in the showroom'],
     ['Trace the','zari.','A close-up of a gold floral zari border on magenta silk'],
-    ['Make it','yours.','A woman in a turquoise and silver saree with layered gold jewellery in the silk showroom']
+    ['Draped in','grace.','A woman in a turquoise and silver saree with layered gold jewellery in the silk showroom']
   ];
   const stage=$('#swipe'), house=$('#house');
   const showcase=stage.parentElement;
